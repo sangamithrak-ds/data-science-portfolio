@@ -24,12 +24,7 @@ I'm an Integrated MSc Data Science student at Amrita, also pursuing the IIT Madr
 | **Tools** | Git, GitHub, VS Code, Google Colab |
 
 ## Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| **Project Name** | One line on the problem you solved and the result | Python, Pandas, Scikit-learn |
-| **Project Name** | One line on the problem you solved and the result | Python, TensorFlow |
-
+Projects will be added here as I develop and complete them.
 > More projects coming soon. Check out my [repositories](https://github.com/ksangamithrak-ds?tab=repositories).
 
 ## Education
